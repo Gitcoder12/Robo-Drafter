@@ -61,3 +61,9 @@ This section supplements the maintainer-authored README above. The original text
 - Improving a simulated robot's task-completion policy after a successful run
 - Mutating a policy after repeated task failures
 - Rolling back an unsafe or invalid configuration
+
+---
+
+## Repository navigation
+
+[Alphabetical file index](FILE_INDEX.md)
