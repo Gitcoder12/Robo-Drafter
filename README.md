@@ -1,4 +1,20 @@
 # Robo-Drafter
+
+<!-- BOOK-NAV-START -->
+## Contents
+
+| Chapter | Type |
+|---|---|
+| 01 · [AI-maintained project notes (secondary — 2026-11-13)](#ai-maintained-project-notes-secondary-2026-11-13) | Chapter |
+| 02 · [Proposed dashboard clarification — open PR, not yet merged (2026-11-13)](#proposed-dashboard-clarification-open-pr-not-yet-merged-2026-11-13) | Section |
+| 03 · [Engineering Audit & Handover — 2026-11-17](#engineering-audit-handover-2026-11-17) | Chapter |
+| 04 · [Confirmed findings](#confirmed-findings) | Section |
+| 05 · [Next actions](#next-actions) | Section |
+| 06 · [Examples Used](#examples-used) | Chapter |
+<!-- BOOK-NAV-END -->
+
+---
+
 Adaptive robotic agent that evaluates task success. Upgrades policies on good runs, mutates strategy on bad runs, and replaces the config entirely on failure. Handles single and multi-task workflows.
 
 #File Structure
@@ -62,8 +78,3 @@ This section supplements the maintainer-authored README above. The original text
 - Mutating a policy after repeated task failures
 - Rolling back an unsafe or invalid configuration
 
----
-
-## Repository navigation
-
-[Alphabetical file index](FILE_INDEX.md)
