@@ -67,3 +67,16 @@ This section supplements the maintainer-authored README above. The original text
 ## Repository navigation
 
 [Alphabetical file index](FILE_INDEX.md)
+
+## Engineering magazines & research journals
+
+**Engineering and popular-science magazines**
+- [IEEE Spectrum](https://spectrum.ieee.org/) — robotics, automation and control systems.
+- [Popular Mechanics](https://www.popularmechanics.com/) — applied mechanical engineering and robotics context.
+
+**Peer-reviewed research**
+- [IEEE Transactions on Robotics](https://www.ieee-ras.org/publications/transactions-on-robotics) — robotics methods and systems.
+- [IEEE Robotics & Automation Magazine](https://www.ieee-ras.org/publications/ra-magazine) — robotics practice and emerging research.
+- [ASME Journal of Mechanisms and Robotics](https://asmedigitalcollection.asme.org/mechanismsrobotics) — mechanisms, design and robotic systems.
+
+**Evidence rule:** distinguish simulation success from physical-robot performance; report task, environment, seeds, failure cases and safety constraints.
