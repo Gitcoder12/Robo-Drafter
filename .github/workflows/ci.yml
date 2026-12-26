@@ -23,8 +23,13 @@ jobs:
           python -m pip install --upgrade pip
           python -m pip install -e ".[dashboard,dev]"
       - name: Compile project code
-        run: python -m compileall -q src examples dashboard.py
+        run: >-
+          python -m compileall -q src examples dashboard.py
+          kinematics.py kinematics_tree.py modular_robot.py
+          power_system.py square_cube_solutions.py
       - name: Run unit tests
         run: python -m pytest -q
       - name: Check CLI entry point
-        run: robo-drafter --help
+        run: |
+          robo-drafter --help
+          robo-drafter validate config/default.yaml

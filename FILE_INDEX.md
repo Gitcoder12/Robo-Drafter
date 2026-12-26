@@ -2,9 +2,10 @@
 
 > Generated from the `main` branch. Paths are listed alphabetically; this index does not imply that source modules should be renamed.
 
-**Tracked files:** 26
+**Tracked files:** 29
 
 - [`.github/workflows/ci.yml`](./.github/workflows/ci.yml)
+- [`.gitignore`](./.gitignore)
 - [`AI_WORKLOG.md`](./AI_WORKLOG.md)
 - [`config/default.yaml`](./config/default.yaml)
 - [`config/mech_risk_register.json`](./config/mech_risk_register.json)
@@ -28,5 +29,7 @@
 - [`src/robo_drafter/mutator.py`](./src/robo_drafter/mutator.py)
 - [`src/robo_drafter/policy.py`](./src/robo_drafter/policy.py)
 - [`src/robo_drafter/types.py`](./src/robo_drafter/types.py)
+- [`tests/test_agent_workflow.py`](./tests/test_agent_workflow.py)
 - [`tests/test_config_loader.py`](./tests/test_config_loader.py)
 - [`tests/test_policy_validation.py`](./tests/test_policy_validation.py)
+- [`tests/test_robotics_modules.py`](./tests/test_robotics_modules.py)
